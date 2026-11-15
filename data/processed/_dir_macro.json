@@ -1,6 +1,6 @@
 {
   "directory": "macro",
-  "updated": "2026-11-01",
+  "updated": "2026-11-15",
   "file_count": 87,
   "tables": [
     {
@@ -1839,7 +1839,7 @@
           ]
         },
         "time_label": {
-          "count": 500,
+          "count": 501,
           "samples": [
             "1985年10月",
             "1985年11月",
@@ -1922,7 +1922,7 @@
           ]
         },
         "time_label": {
-          "count": 166,
+          "count": 167,
           "samples": [
             "1985年10～12月期",
             "1985年1～3月期",
@@ -2093,7 +2093,7 @@
           ]
         },
         "time_label": {
-          "count": 500,
+          "count": 501,
           "samples": [
             "1985年10月",
             "1985年11月",
