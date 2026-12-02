@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-15T22:56:17.793576",
+  "timestamp": "2026-12-02T15:22:12.869521",
   "files": {
     "B_macro_annual.csv": {
       "rows": 26,
@@ -22,8 +22,8 @@
       "size_kb": 43776.5
     },
     "medical.csv": {
-      "rows": 20839,
-      "size_kb": 2571.8
+      "rows": 20934,
+      "size_kb": 2586.2
     },
     "national_census_industry.csv": {
       "rows": 332885,

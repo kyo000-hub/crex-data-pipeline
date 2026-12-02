@@ -1,6 +1,6 @@
 {
   "directory": "medical",
-  "updated": "2026-11-15",
+  "updated": "2026-12-02",
   "file_count": 24,
   "tables": [
     {
@@ -904,8 +904,8 @@
         "time",
         "time_label"
       ],
-      "year_range": "2015-2024",
-      "year_count": 10,
+      "year_range": "2015-2025",
+      "year_count": 11,
       "categories": {
         "tab_label": {
           "count": 3,
@@ -963,7 +963,7 @@
           ]
         },
         "time_label": {
-          "count": 10,
+          "count": 11,
           "samples": [
             "2015年",
             "2016年",
@@ -974,7 +974,8 @@
             "2021年",
             "2022年",
             "2023年",
-            "2024年"
+            "2024年",
+            "2025年"
           ]
         }
       }
@@ -997,8 +998,8 @@
         "time",
         "time_label"
       ],
-      "year_range": "2015-2024",
-      "year_count": 10,
+      "year_range": "2015-2025",
+      "year_count": 11,
       "categories": {
         "tab_label": {
           "count": 4,
@@ -1060,7 +1061,7 @@
           ]
         },
         "time_label": {
-          "count": 10,
+          "count": 11,
           "samples": [
             "2015年",
             "2016年",
@@ -1071,14 +1072,15 @@
             "2021年",
             "2022年",
             "2023年",
-            "2024年"
+            "2024年",
+            "2025年"
           ]
         }
       }
     },
     {
       "table_id": "0003385950",
-      "rows": 15300,
+      "rows": 16830,
       "columns": [
         "value",
         "tab",
@@ -1095,8 +1097,8 @@
         "time_label",
         "unit"
       ],
-      "year_range": "2015-2024",
-      "year_count": 10,
+      "year_range": "2015-2025",
+      "year_count": 11,
       "categories": {
         "tab_label": {
           "count": 1,
@@ -1156,7 +1158,7 @@
           ]
         },
         "time_label": {
-          "count": 10,
+          "count": 11,
           "samples": [
             "2015年",
             "2016年",
@@ -1167,14 +1169,15 @@
             "2021年",
             "2022年",
             "2023年",
-            "2024年"
+            "2024年",
+            "2025年"
           ]
         }
       }
     },
     {
       "table_id": "0003385951",
-      "rows": 1530,
+      "rows": 1683,
       "columns": [
         "value",
         "tab",
@@ -1187,8 +1190,8 @@
         "time_label",
         "unit"
       ],
-      "year_range": "2015-2024",
-      "year_count": 10,
+      "year_range": "2015-2025",
+      "year_count": 11,
       "categories": {
         "tab_label": {
           "count": 1,
@@ -1231,7 +1234,7 @@
           ]
         },
         "time_label": {
-          "count": 10,
+          "count": 11,
           "samples": [
             "2015年",
             "2016年",
@@ -1242,7 +1245,8 @@
             "2021年",
             "2022年",
             "2023年",
-            "2024年"
+            "2024年",
+            "2025年"
           ]
         }
       }
@@ -1637,7 +1641,7 @@
     },
     {
       "table_id": "0004029342",
-      "rows": 292,
+      "rows": 296,
       "columns": [
         "value",
         "tab",
@@ -1649,8 +1653,8 @@
         "time",
         "time_label"
       ],
-      "year_range": "1952-2024",
-      "year_count": 73,
+      "year_range": "1952-2025",
+      "year_count": 74,
       "categories": {
         "tab_label": {
           "count": 2,
@@ -1674,7 +1678,7 @@
           ]
         },
         "time_label": {
-          "count": 73,
+          "count": 74,
           "samples": [
             "1952年",
             "1953年",
@@ -1696,5 +1700,5 @@
       }
     }
   ],
-  "total_rows": 140190
+  "total_rows": 141877
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-15 22:54",
+  "updated": "2026-12-02 15:20",
   "directories": {
     "agriculture": {
       "file_count": 30,
@@ -2546,7 +2546,7 @@
     },
     "construction": {
       "file_count": 15,
-      "total_rows": 336839,
+      "total_rows": 336971,
       "tables": [
         {
           "table_id": "0003125915",
@@ -2624,13 +2624,13 @@
               ]
             }
           },
-          "value_count": 40769,
+          "value_count": 41129,
           "value_range": "0.0-36313.0"
         },
         {
           "table_id": "0003126261",
           "file": "0003126261.csv",
-          "total_rows": 4032,
+          "total_rows": 4050,
           "columns": [
             "value",
             "tab",
@@ -2694,7 +2694,7 @@
               ]
             }
           },
-          "value_count": 4032,
+          "value_count": 4050,
           "value_range": "2.0-3074652.0"
         },
         {
@@ -2855,7 +2855,7 @@
         {
           "table_id": "0003126277",
           "file": "0003126277.csv",
-          "total_rows": 4050,
+          "total_rows": 4068,
           "columns": [
             "value",
             "tab",
@@ -2907,7 +2907,7 @@
               ]
             }
           },
-          "value_count": 4050,
+          "value_count": 4068,
           "value_range": "-84.4-2084366.0"
         },
         {
@@ -3157,7 +3157,7 @@
         {
           "table_id": "0003126568",
           "file": "0003126568.csv",
-          "total_rows": 11088,
+          "total_rows": 11184,
           "columns": [
             "value",
             "tab",
@@ -3221,7 +3221,7 @@
               ]
             }
           },
-          "value_count": 10785,
+          "value_count": 10873,
           "value_range": "0.0-41761429.0"
         },
         {
@@ -8300,7 +8300,7 @@
     },
     "macro": {
       "file_count": 87,
-      "total_rows": 2352668,
+      "total_rows": 2355225,
       "tables": [
         {
           "table_id": "0000010103",
@@ -9929,7 +9929,7 @@
         {
           "table_id": "0002060006",
           "file": "0002060006.csv",
-          "total_rows": 28712,
+          "total_rows": 28817,
           "columns": [
             "value",
             "tab",
@@ -10044,7 +10044,7 @@
               ]
             }
           },
-          "value_count": 28064,
+          "value_count": 28169,
           "value_range": "0.0-100.0"
         },
         {
@@ -10462,7 +10462,7 @@
         {
           "table_id": "0003005865",
           "file": "0003005865.csv",
-          "total_rows": 2565,
+          "total_rows": 2574,
           "columns": [
             "value",
             "tab",
@@ -10545,7 +10545,7 @@
               ]
             }
           },
-          "value_count": 2511,
+          "value_count": 2520,
           "value_range": "1.9-76.8"
         },
         {
@@ -10655,13 +10655,13 @@
               ]
             }
           },
-          "value_count": 48668,
+          "value_count": 48674,
           "value_range": "0.3-100.0"
         },
         {
           "table_id": "0003006300",
           "file": "0003006300.csv",
-          "total_rows": 30045,
+          "total_rows": 30149,
           "columns": [
             "value",
             "tab",
@@ -10759,7 +10759,7 @@
               ]
             }
           },
-          "value_count": 29397,
+          "value_count": 29501,
           "value_range": "0.0-100.0"
         },
         {
@@ -13157,7 +13157,7 @@
         {
           "table_id": "0003411559",
           "file": "0003411559.csv",
-          "total_rows": 1870,
+          "total_rows": 2057,
           "columns": [
             "value",
             "cat01",
@@ -13171,6 +13171,7 @@
           "has_time": true,
           "has_area": false,
           "years": [
+            2014,
             2015,
             2016,
             2017,
@@ -13182,7 +13183,7 @@
             2023,
             2024
           ],
-          "year_range": "2015-2024",
+          "year_range": "2014-2024",
           "areas": [],
           "area_count": 0,
           "axis_info": {
@@ -13217,13 +13218,13 @@
               ]
             }
           },
-          "value_count": 1810,
+          "value_count": 1991,
           "value_range": "-919205.0-1605378.0"
         },
         {
           "table_id": "0003411560",
           "file": "0003411560.csv",
-          "total_rows": 250,
+          "total_rows": 275,
           "columns": [
             "value",
             "tab",
@@ -13241,6 +13242,7 @@
           "has_time": true,
           "has_area": false,
           "years": [
+            2014,
             2015,
             2016,
             2017,
@@ -13252,7 +13254,7 @@
             2023,
             2024
           ],
-          "year_range": "2015-2024",
+          "year_range": "2014-2024",
           "areas": [],
           "area_count": 0,
           "axis_info": {
@@ -13288,13 +13290,13 @@
               ]
             }
           },
-          "value_count": 217,
+          "value_count": 239,
           "value_range": "1.0-22878.0"
         },
         {
           "table_id": "0003411563",
           "file": "0003411563.csv",
-          "total_rows": 35784,
+          "total_rows": 37772,
           "columns": [
             "value",
             "cat01",
@@ -13317,6 +13319,7 @@
             2001,
             2002,
             2003,
+            2014,
             2015,
             2016,
             2017,
@@ -13354,7 +13357,7 @@
               ]
             }
           },
-          "value_count": 35019,
+          "value_count": 36962,
           "value_range": "-919205.0-1605378.0"
         },
         {
@@ -13374,6 +13377,7 @@
           "has_time": true,
           "has_area": true,
           "years": [
+            2014,
             2015,
             2016,
             2017,
@@ -13385,7 +13389,7 @@
             2023,
             2024
           ],
-          "year_range": "2015-2024",
+          "year_range": "2014-2024",
           "areas": [
             "あきる野市",
             "あさぎり町",
@@ -13393,7 +13397,7 @@
             "あわら市",
             "いすみ市"
           ],
-          "area_count": 1871,
+          "area_count": 1872,
           "axis_info": {
             "cat01_label": {
               "count": 5,
@@ -13406,7 +13410,7 @@
               ]
             }
           },
-          "value_count": 74056,
+          "value_count": 78618,
           "value_range": "1.0-140329.0"
         },
         {
@@ -13435,6 +13439,7 @@
             2001,
             2002,
             2003,
+            2014,
             2015,
             2016,
             2017,
@@ -13457,21 +13462,20 @@
           "area_count": 1106,
           "axis_info": {
             "cat01_label": {
-              "count": 9,
+              "count": 8,
               "samples": [
                 "2500g未満出生数",
                 "乳児（１歳未満）死亡数",
                 "人工死産数",
                 "出生数",
                 "周産期死亡数",
-                "妊娠満22週以後の死産数",
                 "新生児（生後4週未満）死亡数",
                 "死亡数",
                 "自然死産数"
               ]
             }
           },
-          "value_count": 93299,
+          "value_count": 93491,
           "value_range": "1.0-140329.0"
         },
         {
@@ -13595,7 +13599,7 @@
               ]
             }
           },
-          "value_count": 49978,
+          "value_count": 49980,
           "value_range": "1462.0-7496.0"
         },
         {
@@ -13788,7 +13792,7 @@
         {
           "table_id": "0003449369",
           "file": "0003449369.csv",
-          "total_rows": 46313,
+          "total_rows": 46452,
           "columns": [
             "value",
             "tab",
@@ -13868,7 +13872,7 @@
               ]
             }
           },
-          "value_count": 45443,
+          "value_count": 45581,
           "value_range": "0.0-6017260.0"
         },
         {
@@ -22554,7 +22558,7 @@
     },
     "medical": {
       "file_count": 24,
-      "total_rows": 140190,
+      "total_rows": 141877,
       "tables": [
         {
           "table_id": "0003027254",
@@ -23447,9 +23451,10 @@
             2021,
             2022,
             2023,
-            2024
+            2024,
+            2025
           ],
-          "year_range": "2015-2024",
+          "year_range": "2015-2025",
           "areas": [],
           "area_count": 0,
           "axis_info": {
@@ -23504,7 +23509,7 @@
               ]
             }
           },
-          "value_count": 44983,
+          "value_count": 44433,
           "value_range": "0.0-69.4"
         },
         {
@@ -23538,9 +23543,10 @@
             2021,
             2022,
             2023,
-            2024
+            2024,
+            2025
           ],
-          "year_range": "2015-2024",
+          "year_range": "2015-2025",
           "areas": [],
           "area_count": 0,
           "axis_info": {
@@ -23599,13 +23605,13 @@
               ]
             }
           },
-          "value_count": 46564,
+          "value_count": 46604,
           "value_range": "0.0-79.6"
         },
         {
           "table_id": "0003385950",
           "file": "0003385950.csv",
-          "total_rows": 15300,
+          "total_rows": 16830,
           "columns": [
             "value",
             "tab",
@@ -23634,9 +23640,10 @@
             2021,
             2022,
             2023,
-            2024
+            2024,
+            2025
           ],
-          "year_range": "2015-2024",
+          "year_range": "2015-2025",
           "areas": [],
           "area_count": 0,
           "axis_info": {
@@ -23693,13 +23700,13 @@
               ]
             }
           },
-          "value_count": 12210,
+          "value_count": 13353,
           "value_range": "0.0-100.0"
         },
         {
           "table_id": "0003385951",
           "file": "0003385951.csv",
-          "total_rows": 1530,
+          "total_rows": 1683,
           "columns": [
             "value",
             "tab",
@@ -23724,9 +23731,10 @@
             2021,
             2022,
             2023,
-            2024
+            2024,
+            2025
           ],
-          "year_range": "2015-2024",
+          "year_range": "2015-2025",
           "areas": [],
           "area_count": 0,
           "axis_info": {
@@ -23766,7 +23774,7 @@
               ]
             }
           },
-          "value_count": 881,
+          "value_count": 961,
           "value_range": "0.0-100.0"
         },
         {
@@ -24154,7 +24162,7 @@
         {
           "table_id": "0004029342",
           "file": "0004029342.csv",
-          "total_rows": 292,
+          "total_rows": 296,
           "columns": [
             "value",
             "tab",
@@ -24241,9 +24249,10 @@
             2021,
             2022,
             2023,
-            2024
+            2024,
+            2025
           ],
-          "year_range": "1952-2024",
+          "year_range": "1952-2025",
           "areas": [],
           "area_count": 0,
           "axis_info": {
@@ -24269,7 +24278,7 @@
               ]
             }
           },
-          "value_count": 292,
+          "value_count": 296,
           "value_range": "0.1-65.4"
         }
       ]
@@ -25460,7 +25469,7 @@
                 "はん用機械器具製造業",
                 "インターネット附随・その他の情報通信業",
                 "ゴム製品製造業",
-                "サービス業(他に分類されないもの)",
+                "サービス業（他に分類されないもの）",
                 "パルプ・紙・紙加工品製造業",
                 "プラスチック製品製造業"
               ]
@@ -26038,7 +26047,7 @@
     },
     "trade": {
       "file_count": 9,
-      "total_rows": 17149,
+      "total_rows": 17244,
       "tables": [
         {
           "table_id": "0003228116",
@@ -26340,7 +26349,7 @@
         {
           "table_id": "0004002160",
           "file": "0004002160.csv",
-          "total_rows": 6354,
+          "total_rows": 6392,
           "columns": [
             "value",
             "cat01",
@@ -26400,7 +26409,7 @@
               ]
             }
           },
-          "value_count": 6354,
+          "value_count": 6392,
           "value_range": "0.0-0.0"
         },
         {
@@ -26466,7 +26475,7 @@
         {
           "table_id": "0004002163",
           "file": "0004002163.csv",
-          "total_rows": 10540,
+          "total_rows": 10597,
           "columns": [
             "value",
             "cat01",
@@ -26526,7 +26535,7 @@
               ]
             }
           },
-          "value_count": 10540,
+          "value_count": 10597,
           "value_range": "0.0-0.0"
         }
       ]
@@ -28114,7 +28123,7 @@
     }
   },
   "total_files": 440,
-  "total_rows": 6506973,
+  "total_rows": 6511444,
   "processed_files": [
     {
       "file": "_dir_agriculture.json",
@@ -28158,7 +28167,7 @@
     },
     {
       "file": "_dir_medical.json",
-      "size_kb": 45.3
+      "size_kb": 45.4
     },
     {
       "file": "_dir_national-census.json",

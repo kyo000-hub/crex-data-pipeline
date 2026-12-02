@@ -93,7 +93,6 @@ year,indicator_id,indicator_name,value,unit,source_id,notes
 2020,gdp-prefectural,県内総生産額（全国）,558836821.0,百万円,estat-gdp,県民経済計算
 2021,gdp-prefectural,県内総生産額（全国）,577351288.0,百万円,estat-gdp,県民経済計算
 2023,housing-starts,住宅着工戸数,281501.0,戸,estat-housing,
-1991,population,総人口,124043.0,千人,estat-population,
 2013,retail-sales,小売販売額,7446.0,10億円,estat-retail,
 2014,retail-sales,小売販売額,7636.0,10億円,estat-retail,
 2015,retail-sales,小売販売額,7859.0,10億円,estat-retail,

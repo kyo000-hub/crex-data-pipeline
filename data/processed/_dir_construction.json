@@ -1,6 +1,6 @@
 {
   "directory": "construction",
-  "updated": "2026-11-15",
+  "updated": "2026-12-02",
   "file_count": 15,
   "tables": [
     {
@@ -58,7 +58,7 @@
           ]
         },
         "time_label": {
-          "count": 231,
+          "count": 233,
           "samples": [
             "2007年10月",
             "2007年11月",
@@ -81,7 +81,7 @@
     },
     {
       "table_id": "0003126261",
-      "rows": 4032,
+      "rows": 4050,
       "columns": [
         "value",
         "tab",
@@ -121,7 +121,7 @@
           ]
         },
         "time_label": {
-          "count": 224,
+          "count": 225,
           "samples": [
             "2008年10月",
             "2008年11月",
@@ -293,7 +293,7 @@
     },
     {
       "table_id": "0003126277",
-      "rows": 4050,
+      "rows": 4068,
       "columns": [
         "value",
         "tab",
@@ -329,7 +329,7 @@
           ]
         },
         "time_label": {
-          "count": 225,
+          "count": 226,
           "samples": [
             "2008年10月",
             "2008年11月",
@@ -610,7 +610,7 @@
     },
     {
       "table_id": "0003126568",
-      "rows": 11088,
+      "rows": 11184,
       "columns": [
         "value",
         "tab",
@@ -651,7 +651,7 @@
           ]
         },
         "time_label": {
-          "count": 231,
+          "count": 233,
           "samples": [
             "2007年10月",
             "2007年11月",
@@ -1263,5 +1263,5 @@
       }
     }
   ],
-  "total_rows": 336839
+  "total_rows": 336971
 }

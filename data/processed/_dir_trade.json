@@ -1,6 +1,6 @@
 {
   "directory": "trade",
-  "updated": "2026-11-15",
+  "updated": "2026-12-02",
   "file_count": 9,
   "tables": [
     {
@@ -316,7 +316,7 @@
     },
     {
       "table_id": "0004002160",
-      "rows": 6354,
+      "rows": 6392,
       "columns": [
         "value",
         "cat01",
@@ -459,7 +459,7 @@
     },
     {
       "table_id": "0004002163",
-      "rows": 10540,
+      "rows": 10597,
       "columns": [
         "value",
         "cat01",
@@ -540,5 +540,5 @@
       }
     }
   ],
-  "total_rows": 17149
+  "total_rows": 17244
 }
